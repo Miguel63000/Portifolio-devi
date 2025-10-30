@@ -1,0 +1,145 @@
+
+#info{
+    text-align: center;
+  
+  .ai{
+    img{
+      width: 32px;
+      height: 32px;
+      margin-top: 94px;
+    }
+  }
+
+div{
+  text-align: center;  
+  justify-content: center;
+  display: flex;
+
+figure {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  border: 3px solid var(--red);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: transparent; 
+}
+
+
+img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+
+  }
+
+    h1{
+      color: var(--gray-200);
+      span{
+        color: var(--red);
+      }
+      margin-top: 56px;
+    }
+
+    h2{
+      color: #E2E4E9;
+      margin-top: 8px;
+      font-size: 56px;
+    }
+    
+    p{
+      margin-top: 20px;
+      color: var(--gray-300);
+    }
+
+    .tech-icons{
+      color: var(--gray-200);
+      display: flex;
+      margin-top: 80px;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+    
+    .tech-icons img{
+      width: 24px;
+      height: 24px;
+      transition: transform 0.3s;
+    }
+
+   .tech {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      background: var(--gray-400); 
+      border-radius: 28px;
+      border: 1px solid var(--gray-400);
+    }
+}
+
+#projetos{
+
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+  h1{
+    span{
+      color:  var(--red);
+    }
+  }
+}
+
+#servi{
+  padding: 88px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+
+  h1{
+    span{
+      color: var(--red);
+    }
+
+    h2{
+      color: var(--gray-100);
+    }
+  }
+}
+
+#meus{
+  justify-content: center;
+  gap: 24px;
+
+  h1{
+    margin-top: 20px;
+  }
+
+  p{
+    margin-top: 8px;
+  }
+
+  div{
+    width: 280px;
+    height: 155px;
+    background-color: var(--gray-500);
+    border-radius: 15px;
+    padding: 20px;
+  }
+}
+
+#header{
+  text-align: center;
+  padding: 128px;
+
+  h1{
+    span{
+      color: var(--purple);
+    }
+  }
+}

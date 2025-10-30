@@ -1,0 +1,33 @@
+.subtitle{
+  font: var(--subtitle);
+  font-family: "Inconsolata", sans-serif;
+}
+
+.title-sm{
+  font: var(--title-sm);
+  font-family: "Asap", sans-serif;
+}
+
+
+
+.title-lg{
+  font: var(--title-md);
+  font-family: "Asap", sans-serif;
+}
+
+
+
+.text-sm{
+  font-family: "Maven Pro", sans-serif;
+  font: var(--text-sm);
+}
+
+.text-md{
+  font-family: "Maven Pro", sans-serif;
+  font: var(--text-md);
+}
+
+.title-md{
+  font: var(--title-md);
+  font-family: "Asap", sans-serif;
+}
