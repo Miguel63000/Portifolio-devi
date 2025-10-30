@@ -35,8 +35,8 @@ body{
 }
 
 .container {
-  width: 400px;
-  height: 320px;
+  width: 96px;
+  height: 96px;
   border: 1px solid red;
   margin: 0 auto;
 }
@@ -99,4 +99,9 @@ footer{
  text-align: center;
  margin-top: 150px;
  font-family: "Asap", sans-serif;
+}
+
+a{
+  text-decoration: none;
+ 
 }

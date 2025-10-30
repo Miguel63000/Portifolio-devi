@@ -17,25 +17,35 @@ div{
 
 figure {
   position: relative;
-  width: 112px;
-  height: 112px;
+  width: 96px;
+  height: 96px;
   border-radius: 50%;
   border: 3px solid var(--red);
   display: flex;
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  background-color: transparent; 
+  background-color: transparent;
+}
 }
 
-
+    .code{
+  width: 31px;
+  height: 21px;
+}
 img {
   width: 96px;
   height: 96px;
   border-radius: 50%;
 }
-
-  }
+.code{
+  position: relative;
+  top: -1.5rem;
+  left: 2rem;
+  max-height: 25px;
+  max-width: 31px;
+}
+  
 
     h1{
       color: var(--gray-200);
@@ -143,3 +153,4 @@ img {
     }
   }
 }
+
